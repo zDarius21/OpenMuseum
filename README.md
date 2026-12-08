@@ -12,7 +12,7 @@
 ![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
 ![Desktop and mobile](https://img.shields.io/badge/desktop%20%26%20mobile-no%20install-b8892f)
 
-<img src="public/og-image.png" alt="OpenMuseum: paintings in gilded frames on a gallery wall" width="720">
+<a href="https://open-museum-tau.vercel.app"><img src="docs/demo.gif" alt="OpenMuseum demo: picking art movements on the start page, walking through the rooms, the audio guide zooming into The Starry Night" width="720"></a>
 
 </div>
 
